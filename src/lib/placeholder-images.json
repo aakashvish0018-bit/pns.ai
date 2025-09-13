@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "kanawati-navratri",
+      "description": "A vibrant Navratri celebration with dancers in traditional attire.",
+      "imageUrl": "https://picsum.photos/seed/1/600/400",
+      "imageHint": "navratri festival"
+    },
+    {
+      "id": "sunburn-festival",
+      "description": "An energetic crowd at a music festival.",
+      "imageUrl": "https://picsum.photos/seed/2/600/400",
+      "imageHint": "music festival"
+    },
+    {
+      "id": "ipl-finals",
+      "description": "A packed cricket stadium during a night match.",
+      "imageUrl": "https://picsum.photos/seed/3/600/400",
+      "imageHint": "cricket stadium"
+    },
+    {
+      "id": "comedy-night",
+      "description": "A stand-up comedian on stage in front of an audience.",
+      "imageUrl": "https://picsum.photos/seed/4/600/400",
+      "imageHint": "stand-up comedy"
+    },
+    {
+      "id": "indie-music-gig",
+      "description": "A band performing at an intimate music venue.",
+      "imageUrl": "https://picsum.photos/seed/5/600/400",
+      "imageHint": "live band"
+    },
+    {
+      "id": "food-carnival",
+      "description": "Various food stalls at an outdoor food carnival.",
+      "imageUrl": "https://picsum.photos/seed/6/600/400",
+      "imageHint": "food festival"
+    }
+  ]
+}
